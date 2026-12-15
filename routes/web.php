@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\Dosen\DashboardController;
 use App\Http\Controllers\RegisterController;
 use Illuminate\Support\Facades\Route;
 
@@ -21,7 +22,7 @@ Route::post('/logout', [AuthController::class, 'logout'])
 
 // ---- Dosen ----
 Route::middleware(['auth', 'role:dosen'])->prefix('dosen')->group(function () {
-    Route::get('/dashboard', fn () => view('dosen.dashboard'))->name('dosen.dashboard');
+    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dosen.dashboard');
 });
 
 // ---- Aslab ----
