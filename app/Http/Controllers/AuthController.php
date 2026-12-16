@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -28,17 +29,15 @@ class AuthController extends Controller
 
         $request->session()->regenerate();
 
-        return redirect()->intended(AuthController::homeFor(Auth::user()));
+        return redirect()->intended(self::homeFor(Auth::user()));
     }
 
-    /** Halaman awal sesuai peran (PRD alur #1) */
-    public static function homeFor(\App\Models\User $user): string
+    /** Halaman awal sesuai peran */
+    public static function homeFor(User $user): string
     {
-        return match ($user->role) {
-            \App\Models\User::DOSEN     => route('dosen.dashboard'),
-            \App\Models\User::ASLAB     => route('aslab.unit-saya'),
-            default                     => route('praktikan.beranda'),
-        };
+        return $user->isAdmin()
+            ? route('admin.dashboard')
+            : route('mahasiswa.beranda');
     }
 
     public function logout(Request $request)

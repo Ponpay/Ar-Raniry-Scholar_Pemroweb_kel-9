@@ -2,11 +2,9 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Praktikan;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
-use Illuminate\Support\Facades\Hash;
 
 class RegisterController extends Controller
 {
@@ -23,6 +21,13 @@ class RegisterController extends Controller
             'name'     => ['required', 'max:100'],
             'email'    => ['required', 'email', 'unique:users,email'],
             'password' => ['required', 'min:8', 'confirmed'],
+        ], [
+            'name.required'     => 'Nama lengkap wajib diisi.',
+            'email.required'    => 'Email wajib diisi.',
+            'email.unique'      => 'Email sudah terdaftar.',
+            'password.required' => 'Password wajib diisi.',
+            'password.min'      => 'Password minimal 8 karakter.',
+            'password.confirmed' => 'Konfirmasi password tidak cocok.',
         ]);
 
         if (! str_ends_with(strtolower($data['email']), self::DOMAIN_MAHASISWA)) {
@@ -34,19 +39,13 @@ class RegisterController extends Controller
         $user = User::create([
             'name'     => $data['name'],
             'email'    => strtolower($data['email']),
-            'password' => Hash::make($data['password']),
-            'role'     => User::PRAKTIKAN, // SELALU praktikan - tidak pernah dari input
-        ]);
-
-        Praktikan::create([
-            'user_id' => $user->id,
-            'unit_id' => null, // belum tergabung - dipilih dosen/aslab kemudian
-            'nim'     => explode('@', $user->email)[0],
+            'password' => $data['password'],
+            'role'     => User::MAHASISWA, // hanya mahasiswa yang boleh daftar mandiri
         ]);
 
         Auth::login($user);
 
-        return redirect()->route('praktikan.beranda')
-                         ->with('status', 'Akun dibuat. Anda belum tergabung di unit - hubungi aslab/dosen.');
+        return redirect()->route('mahasiswa.profil')
+            ->with('status', 'Akun dibuat. Lengkapi data akademikmu untuk mendapat rekomendasi beasiswa.');
     }
 }

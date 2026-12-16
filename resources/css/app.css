@@ -4,6 +4,95 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* ===== Primitif ===== */
+    --color-ink-900: #0B1220;
+    --color-ink-700: #334155;
+    --color-ink-500: #64748B;
+    --color-ink-400: #94A3B8;
+
+    /* ===== Semantik ===== */
+    --color-ink:      #0F172A;
+    --color-ink-soft: #475569;
+    --color-ink-mute: #7C8BA1;
+
+    --color-canvas:  #F6F7FB;
+    --color-surface: #FFFFFF;
+
+    --color-line:      rgba(15, 23, 42, 0.08);
+    --color-line-soft: rgba(15, 23, 42, 0.05);
+
+    --color-aksen:        #4F46E5;
+    --color-aksen-700:    #4338CA;
+    --color-aksen-lembut: #EEF2FF;
+    --color-ungu:         #7C3AED;
+
+    --gradient-brand:        linear-gradient(135deg, #4F46E5 0%, #6D28D9 55%, #8B5CF6 100%);
+    --gradient-brand-lembut: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 60%, #EDE9FE 100%);
+
+    --color-hadir: #047857;   --color-hadir-bg: #ECFDF5;
+    --color-izin:  #B45309;   --color-izin-bg:  #FFF7ED;
+    --color-alpa:  #B91C1C;   --color-alpa-bg:  #FEF2F2;
+    --color-lambat:#854D0E;   --color-lambat-bg:#FEF9C3;
+
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    --radius-kontrol: 10px;
+    --radius-kartu:   16px;
+
+    --shadow-kartu: 0 1px 2px rgb(15 23 42 / .04), 0 4px 16px -4px rgb(15 23 42 / .06);
+    --shadow-angkat: 0 4px 8px rgb(15 23 42 / .05), 0 16px 32px -12px rgb(79 70 229 / .18);
+
+    /* Animasi masuk lembut */
+    --animate-muncul: muncul .45s cubic-bezier(.21,.6,.35,1) both;
+    @keyframes muncul {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+}
+
+/* ===== Dasar ===== */
+html { -webkit-font-smoothing: antialiased; }
+body { font-size: 16px; }
+h1, h2, h3 { letter-spacing: -0.025em; text-wrap: balance; }
+p { text-wrap: pretty; }
+.angka { font-variant-numeric: tabular-nums; }
+
+*:focus-visible { outline: 2px solid var(--color-aksen); outline-offset: 2px; border-radius: 4px; }
+
+/* ===== Signature: garis aksen gradien di atas kartu penting ===== */
+.aksen-atas { position: relative; overflow: hidden; }
+.aksen-atas::before {
+    content: '';
+    position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: var(--gradient-brand);
+}
+
+/* Tekstur titik halus untuk area gradien */
+.dot-grid {
+    background-image: radial-gradient(rgba(255,255,255,.28) 1.4px, transparent 1.4px);
+    background-size: 20px 20px;
+}
+
+/* Tombol dasar */
+.btn {
+    display: inline-flex; align-items: center; gap: .45rem;
+    font-weight: 600; font-size: .875rem; line-height: 1;
+    border-radius: var(--radius-kontrol); padding: .6rem 1rem;
+    transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+    cursor: pointer;
+}
+.btn:active { transform: translateY(1px); }
+.btn-brand {
+    color: #fff; background: var(--gradient-brand);
+    box-shadow: 0 6px 16px -6px rgb(79 70 229 / .55);
+}
+.btn-brand:hover { box-shadow: 0 10px 24px -8px rgb(79 70 229 / .65); filter: saturate(1.08); }
+.btn-ghost {
+    color: var(--color-ink-soft); background: #fff;
+    border: 1px solid var(--color-line);
+}
+.btn-ghost:hover { background: var(--color-aksen-lembut); color: var(--color-aksen-700); border-color: rgba(79,70,229,.25); }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
 }

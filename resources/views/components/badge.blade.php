@@ -1,19 +1,19 @@
 @php
     $map = [
-        'hadir'      => ['✓', 'bg-emerald-50 text-emerald-700 border-emerald-200/70'],
-        'disetujui'  => ['✓', 'bg-emerald-50 text-emerald-700 border-emerald-200/70'],
-        'terbit'     => ['✓', 'bg-emerald-50 text-emerald-700 border-emerald-200/70'],
-        'izin'       => ['◌', 'bg-amber-50 text-amber-700 border-amber-200/70'],
-        'menunggu'   => ['◌', 'bg-amber-50 text-amber-700 border-amber-200/70'],
-        'alpa'       => ['✕', 'bg-red-50 text-red-700 border-red-200/70'],
-        'ditolak'    => ['✕', 'bg-red-50 text-red-700 border-red-200/70'],
-        'terlambat'  => ['!', 'bg-yellow-50 text-yellow-800 border-yellow-300/70'],
-        'draf'       => ['·', 'bg-slate-100 text-slate-600 border-slate-200'],
-        'dikumpulkan'=> ['↑', 'bg-indigo-50 text-indigo-700 border-indigo-200/70'],
-        'dinilai'    => ['✓', 'bg-emerald-50 text-emerald-700 border-emerald-200/70'],
+        'hadir'       => ['✓', 'bg-hadir-bg text-hadir ring-1 ring-inset ring-emerald-600/20'],
+        'disetujui'   => ['✓', 'bg-hadir-bg text-hadir ring-1 ring-inset ring-emerald-600/20'],
+        'terbit'      => ['✓', 'bg-hadir-bg text-hadir ring-1 ring-inset ring-emerald-600/20'],
+        'izin'        => ['◌', 'bg-izin-bg text-izin ring-1 ring-inset ring-amber-600/20'],
+        'menunggu'    => ['◌', 'bg-izin-bg text-izin ring-1 ring-inset ring-amber-600/20'],
+        'alpa'        => ['✕', 'bg-alpa-bg text-alpa ring-1 ring-inset ring-red-600/20'],
+        'ditolak'     => ['✕', 'bg-alpa-bg text-alpa ring-1 ring-inset ring-red-600/20'],
+        'terlambat'   => ['!', 'bg-lambat-bg text-lambat ring-1 ring-inset ring-yellow-600/20'],
+        'draf'        => ['·', 'bg-slate-100 text-ink-mute ring-1 ring-inset ring-slate-500/10'],
+        'dikumpulkan' => ['↑', 'bg-aksen-lembut text-aksen ring-1 ring-inset ring-indigo-600/15'],
+        'dinilai'     => ['✓', 'bg-hadir-bg text-hadir ring-1 ring-inset ring-emerald-600/20'],
     ];
-    [$ikon, $warna] = $map[$status ?? 'draf'] ?? ['·', 'bg-slate-100 text-slate-600 border-slate-200'];
+    [$ikon, $kelas] = $map[$status ?? 'draf'] ?? ['·', 'bg-slate-100 text-ink-mute ring-1 ring-inset ring-slate-500/10'];
 @endphp
-<span class="inline-flex items-center gap-1.5 rounded-full border {{ $warna }} px-2.5 py-0.5 text-[11px] font-semibold leading-5">
+<span class="inline-flex items-center gap-1.5 rounded-full {{ $kelas }} px-2.5 py-0.5 text-[12px] font-bold">
     <span aria-hidden="true">{{ $ikon }}</span>{{ ucfirst($status ?? '-') }}
 </span>
