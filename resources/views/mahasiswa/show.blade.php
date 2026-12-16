@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $beasiswa->nama . ' - SIBEKU')
+@section('title', $beasiswa->nama . ' - Ar-Raniry Scholar')
 
 @section('content')
 <a href="{{ auth()->user()->isAdmin() ? route('beasiswa.index') : route('mahasiswa.beranda') }}"

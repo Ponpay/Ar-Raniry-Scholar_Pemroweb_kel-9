@@ -1,4 +1,4 @@
-# PRD — SIBEKU (Informasi Beasiswa UIN Ar-Raniry)
+# PRD — Ar-Raniry Scholar (Informasi Beasiswa UIN Ar-Raniry)
 
 **Versi:** 2.0 · **Tanggal:** 16 Des 2026 · **Status:** Dibangun
 **Proyek:** UAS Praktikum Pemrograman Web — 1 kelompok (5 orang: Naufal, Riyan, Imam, Ulwais, Muttaqin)
@@ -9,7 +9,7 @@
 
 ## 1. Ringkasan
 
-SIBEKU adalah aplikasi web Laravel untuk menginformasikan **beasiswa** yang bisa
+Ar-Raniry Scholar adalah aplikasi web Laravel untuk menginformasikan **beasiswa** yang bisa
 diikuti mahasiswa UIN Ar-Raniry: admin menerbitkan beasiswa (beserta semester,
 prodi relevan, IPK minimal, kuota, tenggat), mahasiswa mencari & memfilter, lalu
 sistem **menghitung skor kecocokan** berbasis data akademik (prodi, semester, IPK)

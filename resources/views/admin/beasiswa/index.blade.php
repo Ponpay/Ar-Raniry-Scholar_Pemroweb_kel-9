@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kelola Beasiswa - SIBEKU')
+@section('title', 'Kelola Beasiswa - Ar-Raniry Scholar')
 
 @section('content')
 <div class="flex items-center justify-between mb-6">

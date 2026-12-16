@@ -17,8 +17,11 @@
             <div class="flex items-center justify-between">
                 <a href="{{ url('/') }}" class="flex items-center gap-2.5 group">
                     <span class="w-9 h-9 rounded-xl flex items-center justify-center text-[15px] font-black text-white shadow-lg shadow-indigo-950/40 group-hover:scale-105 transition-transform"
-                          style="background: var(--gradient-brand);" aria-hidden="true">B</span>
-                    <span class="text-[17px] font-extrabold tracking-tight text-white">SIBEKU<span class="text-fuchsia-300">.</span></span>
+                          style="background: var(--gradient-brand);" aria-hidden="true">S</span>
+                    <span class="leading-none">
+                        <span class="block text-[10px] font-bold uppercase tracking-[0.16em] text-white/60">Ar-Raniry</span>
+                        <span class="text-[17px] font-extrabold tracking-tight text-white">Scholar<span class="text-fuchsia-300">.</span></span>
+                    </span>
                 </a>
             </div>
 

@@ -18,9 +18,9 @@ class AuthTest extends TestCase
         $this->get('/register')->assertOk();
     }
 
-    public function test_tamu_diarahkan_ke_login()
+    public function test_tamu_lihat_landing_dan_proteksi_halaman_member()
     {
-        $this->get('/')->assertRedirect('/login');
+        $this->get('/')->assertOk();            // landing publik
         $this->get('/beranda')->assertRedirect('/login');
     }
 

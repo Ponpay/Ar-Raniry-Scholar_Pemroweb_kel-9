@@ -1,4 +1,4 @@
-# SIBEKU — Informasi Beasiswa UIN Ar-Raniry
+# Ar-Raniry Scholar — Informasi Beasiswa UIN Ar-Raniry
 
 Aplikasi web Laravel yang menghubungkan **admin** dan **mahasiswa**: admin
 menerbitkan info beasiswa (semester, prodi relevan, IPK minimal, kuota, tenggat),
@@ -27,7 +27,7 @@ Laravel (MVC) · Tailwind CSS v4 + Vite · SQLite (dev) / MySQL (Laragon) · Bla
 Prasyarat: PHP 8.2+, Composer, Node 20+.
 
 ```bash
-git clone https://github.com/Ponpay/siprak.git
+git clone https://github.com/Ponpay/Ar-Raniry-Scholar_Pemroweb_kel-9.git
 cd siprak
 composer install
 cp .env.example .env          # sesuaikan DB_ bila pakai MySQL

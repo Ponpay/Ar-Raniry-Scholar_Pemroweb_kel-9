@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'SIBEKU')</title>
+    <title>@yield('title', 'Ar-Raniry Scholar')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -21,9 +21,10 @@
             <div aria-hidden="true" class="absolute -bottom-24 -left-16 w-80 h-80 rounded-full bg-indigo-300/20 blur-3xl"></div>
 
             <div class="relative flex items-center gap-2.5">
-                <span class="w-9 h-9 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center text-[15px] font-black text-white" aria-hidden="true">B</span>
+                <span class="w-9 h-9 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center text-[15px] font-black text-white" aria-hidden="true">S</span>
                 <div>
-                    <div class="text-[20px] font-black tracking-tight leading-none">SIBEKU<span class="text-fuchsia-300">.</span></div>
+                    <div class="text-white/70 text-[11px] font-bold uppercase tracking-[0.16em]">Ar-Raniry</div>
+                    <div class="text-[20px] font-black tracking-tight leading-none">Scholar<span class="text-fuchsia-300">.</span></div>
                     <div class="text-white/70 text-[13px] mt-1">Portal Beasiswa · UIN Ar-Raniry</div>
                 </div>
             </div>

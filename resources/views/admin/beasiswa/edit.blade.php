@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Edit Beasiswa - SIBEKU')
+@section('title', 'Edit Beasiswa - Ar-Raniry Scholar')
 
 @section('content')
 <h1 class="text-[26px] font-extrabold tracking-tight mb-6">Edit: {{ $beasiswa->nama }}</h1>

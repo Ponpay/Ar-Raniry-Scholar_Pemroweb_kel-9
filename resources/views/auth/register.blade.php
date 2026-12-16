@@ -1,10 +1,10 @@
 @extends('layouts.auth')
-@section('title', 'Daftar - SIBEKU')
+@section('title', 'Daftar - Ar-Raniry Scholar')
 @section('content')
 <div class="rounded-2xl border border-line shadow-[0_12px_32px_rgb(15_23_42/0.08)] overflow-hidden">
     <div class="h-1.5" style="background: var(--gradient-brand)"></div>
     <div class="p-8 bg-surface">
-    <h1 class="text-[26px] font-extrabold mb-1">Daftar ke SIBEKU</h1>
+    <h1 class="text-[26px] font-extrabold mb-1">Daftar ke Scholar</h1>
     <p class="text-slate-500 text-sm mb-6">Khusus mahasiswa - wajib email @student.ar-raniry.ac.id</p>
 
     @error('name')  <div class="mb-2 rounded bg-red-100 text-red-800 px-3 py-2 text-sm">{{ $message }}</div> @enderror

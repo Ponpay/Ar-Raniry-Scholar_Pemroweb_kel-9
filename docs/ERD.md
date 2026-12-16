@@ -1,6 +1,6 @@
-# SIBEKU — ERD & Struktur Database
+# Ar-Raniry Scholar — ERD & Struktur Database
 
-**Aplikasi:** SIBEKU (Informasi Beasiswa UIN Ar-Raniry) — UAS Praktikum Pemrograman Web
+**Aplikasi:** Ar-Raniry Scholar (Informasi Beasiswa UIN Ar-Raniry) — UAS Praktikum Pemrograman Web
 **DBMS:** SQLite (dev) / MySQL (Laragon) · **ORM:** Eloquent (Laravel)
 
 ## Diagram Relasi (Mermaid)

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Profil - SIBEKU')
+@section('title', 'Profil - Ar-Raniry Scholar')
 
 @section('content')
 <h1 class="text-[26px] font-extrabold tracking-tight mb-1">Profil Akademik</h1>

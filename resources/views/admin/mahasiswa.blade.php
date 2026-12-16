@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Mahasiswa - SIBEKU')
+@section('title', 'Mahasiswa - Ar-Raniry Scholar')
 
 @section('content')
 <h1 class="text-[26px] font-extrabold tracking-tight mb-1">Mahasiswa Terdaftar</h1>

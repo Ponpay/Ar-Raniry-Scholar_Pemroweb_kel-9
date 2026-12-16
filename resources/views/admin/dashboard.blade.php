@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Dashboard Admin - SIBEKU')
+@section('title', 'Dashboard Admin - Ar-Raniry Scholar')
 
 @section('content')
 <div class="flex items-center justify-between mb-6">
