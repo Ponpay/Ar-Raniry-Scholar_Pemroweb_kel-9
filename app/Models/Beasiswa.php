@@ -6,6 +6,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Beasiswa extends Model
 {
+    use \Illuminate\Database\Eloquent\Factories\HasFactory;
+
     public const INTERNAL  = 'internal';
     public const EKSTERNAL = 'eksternal';
 

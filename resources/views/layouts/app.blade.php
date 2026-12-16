@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'SIPRAK')</title>
+    <title>@yield('title', 'Ar-Raniry Scholar')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-canvas text-ink min-h-screen font-sans">
+    <a href="#konten" class="skip-link">Lewati ke konten utama</a>
     <div class="min-h-screen flex flex-col md:flex-row">
         {{-- ===== Sidebar ===== --}}
         <aside class="md:w-[248px] md:shrink-0 md:min-h-screen px-4 py-5 text-white/85 md:sticky md:top-0 md:self-start"
@@ -20,7 +21,7 @@
                           style="background: var(--gradient-brand);" aria-hidden="true">S</span>
                     <span class="leading-none">
                         <span class="block text-[10px] font-bold uppercase tracking-[0.16em] text-white/60">Ar-Raniry</span>
-                        <span class="text-[17px] font-extrabold tracking-tight text-white">Scholar<span class="text-fuchsia-300">.</span></span>
+                        <span class="text-[17px] font-extrabold tracking-tight text-white font-display">Scholar<span class="text-fuchsia-300">.</span></span>
                     </span>
                 </a>
             </div>
@@ -76,11 +77,11 @@
         </aside>
 
         {{-- ===== Konten ===== --}}
-        <main class="flex-1 min-w-0">
+        <main id="konten" class="flex-1 min-w-0">
             {{-- Topbar mobile --}}
             <div class="md:hidden px-4 py-3 flex items-center justify-between text-white sticky top-0 z-20 backdrop-blur-md"
                  style="background: linear-gradient(90deg, #1E1B4B 0%, #4338CA 100%);">
-                <span class="text-sm font-bold">{{ auth()->user()?->name ?? 'SIPRAK' }}</span>
+                <span class="text-sm font-bold">{{ auth()->user()?->name ?? 'Scholar' }}</span>
                 @auth
                     <form method="POST" action="{{ route('logout') }}">
                         @csrf

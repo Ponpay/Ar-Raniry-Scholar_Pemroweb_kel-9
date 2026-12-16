@@ -6,7 +6,7 @@
     <title>@yield('title', 'Ar-Raniry Scholar')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <style>
         main :focus-visible { outline-color: var(--color-aksen); }
@@ -31,27 +31,32 @@
 
             <div class="relative">
                 <h2 class="text-[34px] lg:text-[40px] leading-[1.15] font-black max-w-[560px] text-balance">
-                    Dosen melihat rekap <span class="text-fuchsia-200">tanpa bertanya.</span><br>
-                    Aslab menginput tanpa <span class="whitespace-nowrap text-fuchsia-200">grup&nbsp;WA.</span>
+                    Temukan beasiswa yang <span class="text-fuchsia-200">cocok untukmu.</span><br>
+                    Tanpa <span class="whitespace-nowrap text-fuchsia-200">tenggat terlewat.</span>
                 </h2>
 
-                {{-- SIGNATURE: widget rekap melayang --}}
+                {{-- SIGNATURE: kartu kecocokan melayang --}}
                 <div class="mt-8 max-w-[430px] rotate-[-1.5deg] rounded-2xl bg-white/12 backdrop-blur-md border border-white/25 p-4 shadow-2xl shadow-indigo-950/40">
                     <div class="flex items-center justify-between text-[12px] text-white/80">
-                        <span class="font-bold text-white">Unit TI-5A</span>
-                        <span class="font-semibold">Rabu 14:00</span>
+                        <span class="font-bold text-white">Kecocokanmu</span>
+                        <span class="font-semibold">Beasiswa BAZNAS</span>
                     </div>
                     <div class="mt-3 flex items-center gap-3">
-                        <div class="text-[30px] font-black angka leading-none">88%</div>
-                        <div class="text-[11px] text-white/75 leading-tight">kehadiran<br>tertinggi</div>
+                        <div class="text-[30px] font-black angka leading-none">90</div>
+                        <div class="text-[11px] text-white/75 leading-tight">skor<br>kecocokan</div>
                         <div class="flex-1"></div>
                         <div class="text-right">
-                            <div class="text-[18px] font-extrabold angka leading-none">6/8</div>
-                            <div class="text-[11px] text-white/75">laprak kumpul</div>
+                            <div class="text-[18px] font-extrabold leading-none">✓</div>
+                            <div class="text-[11px] text-white/75">Sangat Direkomendasikan</div>
                         </div>
                     </div>
                     <div class="mt-3 h-2 rounded-full bg-white/20 overflow-hidden">
-                        <div class="h-full w-[75%] rounded-full" style="background: linear-gradient(90deg, #34D399, #A7F3D0);"></div>
+                        <div class="h-full w-[90%] rounded-full" style="background: linear-gradient(90deg, #34D399, #A7F3D0);"></div>
+                    </div>
+                    <div class="mt-2.5 space-y-1 text-[11px] text-white/75">
+                        <div>✓ Prodi Sistem Informasi termasuk target</div>
+                        <div>✓ Semester 5 ada dalam rentang 3–7</div>
+                        <div>✓ IPK 3.75 memenuhi minimal 3.25</div>
                     </div>
                 </div>
             </div>

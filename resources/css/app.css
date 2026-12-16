@@ -34,7 +34,8 @@
     --color-alpa:  #B91C1C;   --color-alpa-bg:  #FEF2F2;
     --color-lambat:#854D0E;   --color-lambat-bg:#FEF9C3;
 
-    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Onest', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Bricolage Grotesque', 'Onest', ui-sans-serif, system-ui, sans-serif;
 
     --radius-kontrol: 10px;
     --radius-kartu:   16px;
@@ -53,11 +54,28 @@
 /* ===== Dasar ===== */
 html { -webkit-font-smoothing: antialiased; }
 body { font-size: 16px; }
-h1, h2, h3 { letter-spacing: -0.025em; text-wrap: balance; }
+h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+}
+h1, h2 { line-height: 1.12; }
+h3 { line-height: 1.25; }
 p { text-wrap: pretty; }
 .angka { font-variant-numeric: tabular-nums; }
 
 *:focus-visible { outline: 2px solid var(--color-aksen); outline-offset: 2px; border-radius: 4px; }
+
+/* Skip link (WCAG 2.4.1) */
+.skip-link {
+    position: absolute; left: 1rem; top: -3.5rem; z-index: 100;
+    background: #fff; color: var(--color-aksen-700);
+    font-weight: 700; font-size: .875rem;
+    padding: .6rem 1rem; border-radius: var(--radius-kontrol);
+    box-shadow: var(--shadow-kartu);
+    transition: top .15s ease;
+}
+.skip-link:focus { top: 1rem; }
 
 /* ===== Signature: garis aksen gradien di atas kartu penting ===== */
 .aksen-atas { position: relative; overflow: hidden; }

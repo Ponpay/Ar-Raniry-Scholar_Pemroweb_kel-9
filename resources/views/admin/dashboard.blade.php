@@ -12,10 +12,10 @@
 </div>
 
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-    <x-stat label="Beasiswa Terbit" :nilai="$stats['terbit']" satuan="program" ikon="●" keterangan="Terlihat mahasiswa" />
-    <x-stat label="Draf" :nilai="$stats['draft']" satuan="program" ikon="◌" keterangan="Belum diterbitkan" />
-    <x-stat label="Mahasiswa" :nilai="$stats['mahasiswa']" satuan="akun" ikon="◆" keterangan="Terdaftar" />
-    <x-stat label="Tenggat Mendekat" :nilai="$stats['terdekat']" satuan="program" ikon="▲" keterangan="Masih berjalan" />
+    <x-stat label="Beasiswa Terbit" :nilai="$stats['terbit']" satuan="program" ikon="award" keterangan="Terlihat mahasiswa" />
+    <x-stat label="Draf" :nilai="$stats['draft']" satuan="program" ikon="doc" keterangan="Belum diterbitkan" />
+    <x-stat label="Mahasiswa" :nilai="$stats['mahasiswa']" satuan="akun" ikon="user" keterangan="Terdaftar" />
+    <x-stat label="Tenggat Mendekat" :nilai="$stats['terdekat']" satuan="program" ikon="clock" keterangan="Masih berjalan" />
 </div>
 
 <x-card judul="Beasiswa Terdekat" class="mt-6">

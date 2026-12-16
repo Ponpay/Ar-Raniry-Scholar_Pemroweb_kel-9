@@ -11,13 +11,15 @@
 {{-- Shortcut --}}
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-7">
     @foreach ([
-        ['🎯', 'Rekomendasi', 'Skor kecocokanmu', '#rekomendasi'],
-        ['🗂', 'Semua beasiswa', 'Katalog penuh', '#semua'],
-        ['👤', 'Profil akademik', $profil ? $profil->prodi : 'Belum lengkap', route('mahasiswa.profil')],
-        ['⏰', 'Tenggat terdekat', $items->count() ? $items->first()->beasiswa->tenggat->translatedFormat('d M Y') : '—', '#semua'],
+        ['target', 'Rekomendasi', 'Skor kecocokanmu', '#rekomendasi'],
+        ['grid', 'Semua beasiswa', 'Katalog penuh', '#semua'],
+        ['user', 'Profil akademik', $profil ? $profil->prodi : 'Belum lengkap', route('mahasiswa.profil')],
+        ['clock', 'Tenggat terdekat', $items->count() ? $items->first()->beasiswa->tenggat->translatedFormat('d M Y') : '—', '#semua'],
     ] as [$ikon, $judul, $ket, $url])
         <a href="{{ $url }}" class="group bg-white rounded-kartu border border-line shadow-kartu hover:shadow-angkat px-4 py-3.5 transition-all">
-            <div class="w-10 h-10 rounded-xl bg-aksen-lembut flex items-center justify-center text-[18px] group-hover:scale-110 transition-transform">{{ $ikon }}</div>
+            <div class="w-10 h-10 rounded-xl bg-aksen-lembut text-aksen flex items-center justify-center group-hover:scale-110 transition-transform">
+                <x-icon :name="$ikon" class="w-5 h-5" />
+            </div>
             <div class="mt-2.5 text-[13.5px] font-bold leading-tight">{{ $judul }}</div>
             <div class="text-[12px] text-ink-mute mt-0.5 truncate">{{ $ket }}</div>
         </a>
